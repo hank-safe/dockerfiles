@@ -1,7 +1,7 @@
-# Since v2.16.0, official releases support multi-arch (amd64/arm64)
-ARG app_version=2.16.0
-
 FROM rockylinux/rockylinux:10.0
+
+# re-declare to inherit the global ARG above into this stage
+ARG app_version=2.16.0
 
 WORKDIR /packs
 
